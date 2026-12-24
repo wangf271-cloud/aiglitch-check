@@ -12,8 +12,18 @@ of eyeballing playback and hoping.
 
 ## Install
 
+Requires Python 3.9+ and `ffmpeg` on PATH.
+
 ```bash
-pip install aiglitch-check   # requires ffmpeg on PATH
+pip install git+https://github.com/wangf271-cloud/aiglitch-check.git
+```
+
+Or from a clone:
+
+```bash
+git clone https://github.com/wangf271-cloud/aiglitch-check.git
+cd aiglitch-check
+pip install .
 ```
 
 ## Usage
@@ -36,6 +46,13 @@ Outputs in `glitch-check-out/`:
 4. **Face stability** — identity drift, asymmetric eyes, teeth flicker
 5. **Text & logos** — garbled lettering, morphing signs
 6. **Background continuity** — furniture shifting, light sources jumping
+
+## Why I built it
+
+I generate AI video and kept catching glitches only after publishing —
+a shoe melting in frame 12, fingers fusing for half a second. Checking
+by scrubbing playback missed them; checking a contact sheet against a
+fixed checklist doesn't.
 
 ## License
 
