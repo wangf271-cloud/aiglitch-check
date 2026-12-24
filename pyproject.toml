@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aiglitch-check"
+version = "0.1.0"
+description = "Frame-by-frame QA for AI-generated video: contact sheet plus a glitch checklist for hands, feet, contact points, face, text and background."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+
+[project.scripts]
+aiglitch-check = "aiglitch_check.cli:main"
